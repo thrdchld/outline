@@ -4,7 +4,7 @@ DOKUMEN PENGEMBANGAN NOVEL — CHAOTIC COUPLE (v18.4 — REVISI TERARAH OUTLINE)
 
 Judul: Chaotic Couple
 
-Versi Dokumen: v18.4 (Revisi Terarah Fiksi: Kedalaman Emosional Gema, Ritme Arc 5, Klimaks Bab 44, & Penutup Bab 46)
+Versi Dokumen: v18.4 (Pemolesan Akhir Outline: Kesinambungan Kontainer Bab 37, Logika Adegan Helikopter & Kondisi Johan Bab 44, serta Pemisahan Kartu NFC & Kartu Akses Brankas Bab 38–45)
 
 Format Target: Novel fiksi 46 bab (target ideal 650–850 kata per bab; batas minimum 500 kata per bab).
 
@@ -108,15 +108,17 @@ Koordinat 2: Akses bungker tebing bawah tanah Vila Dharmaputra di Puncak-Bogor (
 
 Kode Numerik: Kunci sandi utama untuk membuka akses data di server bungker bawah tanah (Bab 43).
 
-Jalur Perangkat Cold Wallet & Kartu NFC:
+Jalur Perangkat Cold Wallet & Pemisahan Kartu NFC vs Kartu Akses Brankas Utama:
 
-Perangkat cold wallet diserahkan ke Om Viktor (Bab 21), disimpan di brankas kapal pesiar di Marina Teluk Utara (Bab 25), diambil Andrea saat isolasi 72 jam Viktor (Bab 31), lalu jatuh ke tangan Pak Johan (Bab 34).
+Perangkat cold wallet: Diserahkan ke Om Viktor (Bab 21), disimpan di brankas kapal pesiar di Marina Teluk Utara (Bab 25), diambil Andrea saat isolasi 72 jam Viktor (Bab 31), lalu jatuh ke tangan Pak Johan (Bab 34).
 
-Kartu kunci NFC fisik dititipkan Nira di loker penitipan stasiun pinggiran (Bab 32), diambil saat pengawalan Bima (Bab 38), dan diserahkan kepada utusan Johan di kantor Benny (Bab 38).
+Kartu kunci NFC fisik (kunci perangkat kripto): Dititipkan Nira di loker penitipan stasiun pinggiran (Bab 32), diambil saat pengawalan Bima (Bab 38), dan diserahkan kepada utusan Johan di kantor Benny (Bab 38)—tidak pernah kembali ke tangan Nira maupun Raga setelah Bab 38.
+
+Kartu akses & kode Brankas Utama safehouse Jakarta Utara: Diberikan Om Viktor kepada Raga dan Nira sejak Bab 25, disimpan terpisah oleh Raga, tetap tidak disentuh saat Nira mengambil perlengkapan di Loker Logistik (Bab 41), dan diserahkan Raga kepada Jaksa Kinanti di Bab 45 untuk membuka penyitaan aset Menara Finansial Nusantara.
 
 Kompartemen Safehouse Jakarta Utara: Terdiri atas Brankas Utama (menyimpan 100% uang asing dan emas batangan bernomor seri dari Menara Finansial Nusantara secara utuh) dan Loker Logistik Tim (menyimpan senjata, amunisi, bug-out bag, serta—sejak Bab 32—prasasti perunggu, berkas pemerasan Reyhan, dan ponsel bukti). Brankas Utama tidak dibuka Nira di Bab 41 dan baru diserahkan aksesnya di Bab 45.
 
-150 Kg Berlian Konflik & Obligasi Pembawa: Direbut dalam operasi helikopter kargo berat (3,5 ton / 12 awak; 6 orang + Roko; 3 peti kedap air sekitar 165 kg) setelah Nira menyaring kontainer lewat manifest pelabuhan ke Blok D dan Roko mengendus tinta obligasi (Bab 35–37), diserahkan ke kurir Johan menuju off-site vault perusahaan cangkang konsorsium (Bab 37), lalu koordinatnya ditemukan Raga di server bungker (Bab 43).
+150 Kg Berlian Konflik & Obligasi Pembawa: Direbut dalam operasi helikopter kargo berat (3,5 ton / 12 awak; 6 orang + Roko; 3 peti kedap air sekitar 165 kg) setelah Nira menyaring manifest pelabuhan menjadi empat kontainer kandidat di Blok D dan pemeriksaan langsung/penciuman Roko memastikan barang target hanya berada di tiga kontainer tersebut (Bab 35–37), diserahkan ke kurir Johan menuju off-site vault perusahaan cangkang konsorsium (Bab 37), lalu koordinatnya ditemukan Raga di server bungker (Bab 43).
 
 Ketegangan Emosional Nira & Raga: Retakan akibat rahasia dan keputusan sepihak Nira di sekitar kantor Benny (Bab 26–27) tidak langsung sembuh di sekoci (Bab 30); tetap terasa dingin/taktis sepanjang Bab 30–32, mulai mencair saat Nira mengakui ketakutannya demi Gema (Bab 34), dan pulih penuh menjelang perpisahan taktis di bungker (Bab 42).
 
@@ -136,11 +138,11 @@ Aksi Klub Nebula & Viral #ChaoticCouple (Bab 12–15): Pembobolan brankas Klub M
 
 Arc Jakarta, Brankas Menara Finansial, & Retaknya Kepercayaan (Bab 16–27): Tinggal di apartemen Dion; analisis Zack atas cold wallet; pembacaan pembukuan ganda oleh Nira; kunjungan ke Bu Rini; perekrutan oleh Om Viktor; pencurian di Menara Finansial Nusantara; penyimpanan harta di Brankas Utama safehouse Jakarta Utara; awal jejak Jaksa Kinanti dan Bripka Dani; pertemuan dengan Benny Tampubolon; pertengkaran, pencurian berkas Reyhan dari brankas Benny, dan penemuan alat sadap.
 
-Lima Hari Terpisah, Pesawat Jatuh, & Marina (Bab 28–32): Penyamaran Nira di pusat kebugaran Kordel dan penyusupan Raga di lapangan terbang; pertarungan di pesawat kargo rendah di atas Kepulauan Seribu, pendaratan darurat di laut, serta penjemputan oleh Raga dan Felipe lewat perahu cepat bermesin ganda; isolasi komunikasi 72 jam Viktor di kapal pesiar Marina Teluk Utara; pengkhianatan Tania dan Andrea; kematian Om Viktor; pemindahan barang bukti ke Loker Logistik safehouse dan penitipan kartu NFC.
+Lima Hari Terpisah, Pesawat Jatuh, & Marina (Bab 28–32): Penyamaran Nira di pusat kebugaran Kordel dan penyusupan Raga di lapangan terbang; pertarungan di pesawat kargo rendah di atas Kepulauan Seribu, pendaratan darurat di laut, serta penjemputan oleh Raga dan Felipe lewat perahu cepat bermesin ganda; isolasi komunikasi 72 jam Viktor di kapal pesiar Marina Teluk Utara; pengkhianatan Tania dan Andrea; kematian Om Viktor; pemindahan barang bukti ke Loker Logistik safehouse dan penitipan kartu kunci NFC perangkat kripto.
 
-Vila Dharmaputra, Operasi Helikopter, & Pengakuan Palsu (Bab 33–38): Penyergapan di galangan kapal (Koordinat 1), penyekapan di Vila Dharmaputra, pencurian helikopter kargo berat di pangkalan PT Rajawali lewat peran Bima dan pawang K-9 Surya bersama Roko, ledakan pengalih perhatian di Selat Sunda, perebutan 3 peti berlian dan obligasi ke off-site vault konsorsium, rekaman/surat pengakuan di kantor Benny, OTT kejaksaan, penangkapan Nira oleh kejaksaan dan penangkapan Raga oleh unit Reyhan, serta rilis video suntingan.
+Vila Dharmaputra, Operasi Helikopter, & Pengakuan Palsu (Bab 33–38): Penyergapan di galangan kapal (Koordinat 1), penyekapan di Vila Dharmaputra, pencurian helikopter kargo berat di pangkalan PT Rajawali lewat peran Bima dan pawang K-9 Surya bersama Roko, ledakan pengalih perhatian di Selat Sunda, penyaringan empat kontainer kandidat di Blok D hingga pengamanan 3 peti berlian dan obligasi ke off-site vault konsorsium, rekaman/surat pengakuan serta penyerahan kartu kunci NFC perangkat kripto kepada utusan Johan di kantor Benny, OTT kejaksaan, penangkapan Nira oleh kejaksaan dan penangkapan Raga oleh unit Reyhan, serta rilis video suntingan.
 
-Penyelamatan, Bungker Tebing, & Batas Jembatan Tol (Bab 39–45): Kesepakatan awal kerja sama dan perlindungan darurat Gema; penangguhan bersyarat Nira dengan pengawalan dua penyidik kejaksaan (Yuda dan Aris) serta koordinasi lintas penyidik untuk Raga; pengosongan piket Polsek Pinggiran Utara oleh Reyhan dan serangan preman bayaran; penyergapan di tol lingkar utara, tindakan Nira mengambil perlengkapan di Loker Logistik safehouse, penyelamatan Raga dan Bripka Dani, serta penyerahan berkas Reyhan; penyerbuan bungker tebing Vila Dharmaputra (Koordinat 2 & Kode Numerik), pengambilan data server, konfrontasi Nira dengan Johan di helipad saat badai, dan penyerahan diri di Jembatan Layang Tol Lembah Hijau.
+Penyelamatan, Bungker Tebing, & Batas Jembatan Tol (Bab 39–45): Kesepakatan awal kerja sama dan perlindungan darurat Gema; penangguhan bersyarat Nira dengan pengawalan dua penyidik kejaksaan (Yuda dan Aris) serta koordinasi lintas penyidik untuk Raga; pengosongan piket Polsek Pinggiran Utara oleh Reyhan dan serangan preman bayaran; penyergapan di tol lingkar utara, tindakan Nira mengambil perlengkapan di Loker Logistik safehouse, penyelamatan Raga dan Bripka Dani, serta penyerahan berkas Reyhan; penyerbuan bungker tebing Vila Dharmaputra (Koordinat 2 & Kode Numerik), pengambilan data server, konfrontasi Nira dengan Johan di helipad saat badai hingga kecelakaan helikopter yang melukai Johan dan menghancurkan kartu NFC di dalam helikopter, serta penyerahan diri dan penyerahan drive data server, prasasti perunggu, serta kartu akses dan kode Brankas Utama safehouse di Jembatan Layang Tol Lembah Hijau.
 
 Penyelesaian Perkara & Awal Baru di Singapura (Bab 46): Proses peradilan lanjutan hingga putusan berkekuatan hukum tetap yang memadukan pertanggungjawaban pidana atas perbuatan sendiri dengan keringanan atas peran kesaksian dan penyitaan/pengembalian aset, reuni penuh makna dan pengembalian cincin warisan kepada Gema di hadapan Nira dan Raga, serta keberangkatan keluarga ke Singapura setelah seluruh proses dan perizinan yang diperlukan terpenuhi.
 
@@ -642,11 +644,11 @@ Konflik / Masalah: Uang dan emas dari Menara Finansial bernomor seri terdaftar s
 
 Motivasi Tindakan: Mengamankan aset di tempat terpisah sesuai fungsinya, menutup utang budi Dion, memastikan jalur masa depan Gema mulai terbuka, dan menelusuri perantara aliran dana gelap.
 
-Peristiwa Penting: Pelunasan ke Dion dan penyerahan salinan buku besar sebagai pengungkit; penyimpanan 100% hasil Menara Finansial di Brankas Utama safehouse gudang pendingin Jakarta Utara (terpisah dari Loker Logistik Tim), sementara fisik cold wallet disimpan di brankas kapal pesiar di Marina Teluk Utara; Nira-Raga menginap di hotel yang dipesan Tania (yang diam-diam menyadap atas perintah Benny), di mana Nira menceritakan kabar Gema dari Bu Rini kepada Raga dan Raga menggenggam tangan Nira sambil menatap foto Gema—membuat taruhan masa depan keluarga mereka terasa nyata tepat sebelum badai pengkhianatan datang; Kinanti dan Dani melacak aliran dana dan menemukan nama Benny.
+Peristiwa Penting: Pelunasan ke Dion dan penyerahan salinan buku besar sebagai pengungkit; penyimpanan 100% hasil Menara Finansial di Brankas Utama safehouse gudang pendingin Jakarta Utara (terpisah dari Loker Logistik Tim), sementara fisik cold wallet disimpan di brankas kapal pesiar di Marina Teluk Utara; Om Viktor menyerahkan titik koordinat serta kartu akses dan kode Brankas Utama safehouse kepada Raga dan Nira; Nira-Raga menginap di hotel yang dipesan Tania (yang diam-diam menyadap atas perintah Benny), di mana Nira menceritakan kabar Gema dari Bu Rini kepada Raga dan Raga menggenggam tangan Nira sambil menatap foto Gema—membuat taruhan masa depan keluarga mereka terasa nyata tepat sebelum badai pengkhianatan datang; Kinanti dan Dani melacak aliran dana dan menemukan nama Benny.
 
 Perubahan Situasi / Hubungan: Konflik meluas dari sekadar pelarian menjadi benturan tidak langsung dengan aparat yang mulai melacak perantara, sementara impian hidup normal bersama Gema terasa begitu dekat namun rapuh.
 
-Informasi Baru untuk Pembaca: Nama pengacara Benny Tampubolon muncul dalam penelusuran aliran dana gelap oleh Kinanti dan Dani.
+Informasi Baru untuk Pembaca: Nama pengacara Benny Tampubolon muncul dalam penelusuran aliran dana gelap oleh Kinanti dan Dani, dan Raga-Nira memegang langsung kartu akses serta kode Brankas Utama safehouse.
 
 Ketegangan / Pertanyaan Pembaca: Apa yang akan ditawarkan Benny ketika berhadapan langsung dengan Nira dan Raga?
 
@@ -784,11 +786,11 @@ Konflik / Masalah: Viktor menderita luka siksaan parah saat pasukan polisi menye
 
 Motivasi Tindakan: Mengakhiri penderitaan Viktor sesuai permintaannya, kabur lewat jalur air ke safehouse Jakarta Utara, dan menyiapkan posisi tawar.
 
-Peristiwa Penting: Raga menembak Om Viktor atas permintaan belas kasihnya sebelum polisi menyerbu; keduanya kabur ke safehouse gudang pendingin Jakarta Utara memakai akses yang diberikan sejak Bab 25; menyimpan prasasti, berkas Reyhan, dan ponsel bukti di Loker Logistik Tim (tanpa membuka Brankas Utama), lalu menitipkan kartu kunci NFC fisik di loker stasiun pinggiran.
+Peristiwa Penting: Raga menembak Om Viktor atas permintaan belas kasihnya sebelum polisi menyerbu; keduanya kabur ke safehouse gudang pendingin Jakarta Utara memakai akses yang diberikan sejak Bab 25; menyimpan prasasti, berkas Reyhan, dan ponsel bukti di Loker Logistik Tim (tanpa membuka Brankas Utama, sementara kartu akses serta kode Brankas Utama tetap dipegang Raga), lalu hanya menitipkan kartu kunci NFC fisik perangkat kripto di loker penitipan stasiun pinggiran.
 
-Perubahan Situasi / Hubungan: Nira dan Raga kehilangan mentor sekaligus pelindung, namun memegang kartu kunci NFC sebagai alat tawar nyawa.
+Perubahan Situasi / Hubungan: Nira dan Raga kehilangan mentor sekaligus pelindung, namun memegang kartu kunci NFC perangkat kripto sebagai alat tawar nyawa.
 
-Informasi Baru untuk Pembaca: Kartu kunci NFC fisik disimpan terpisah di loker penitipan stasiun pinggiran.
+Informasi Baru untuk Pembaca: Kartu kunci NFC fisik perangkat kripto disimpan terpisah di loker penitipan stasiun pinggiran, berbeda dari kartu akses Brankas Utama safehouse yang masih dipegang Raga.
 
 Ketegangan / Pertanyaan Pembaca: Akankah pertukaran kartu kunci NFC dengan Pak Johan berjalan aman, atau justru menjerat mereka lebih dalam?
 
@@ -802,9 +804,9 @@ Tokoh Fokus: Nira dan Pak Johan (bersama Raga).
 
 Konflik / Masalah: Nira dan Raga justru disergap saat mendatangi Koordinat 1 dan dibawa ke Vila Dharmaputra dengan mata tertutup.
 
-Motivasi Tindakan: Menawarkan pertukaran demi keselamatan, sementara Johan ingin memaksa penyerahan kartu kunci NFC dan mengendalikan mereka lewat ancaman terhadap Gema.
+Motivasi Tindakan: Menawarkan pertukaran demi keselamatan, sementara Johan ingin memaksa penyerahan kartu kunci NFC perangkat kripto dan mengendalikan mereka lewat ancaman terhadap Gema.
 
-Peristiwa Penting: Penyergapan di galangan kapal tua PT Dharmaputra Maritim menggunakan Koordinat 1; dibawa ke Vila Dharmaputra di Puncak-Bogor; Johan menunjukkan foto terbaru Gema di halaman yayasan rumah aman (yang lokasinya bocor lewat oknum staf yang disuap kaki tangan Johan) untuk mematahkan pertahanan mental Nira dan Raga; keduanya dibiarkan hidup karena kartu kunci NFC belum diserahkan.
+Peristiwa Penting: Penyergapan di galangan kapal tua PT Dharmaputra Maritim menggunakan Koordinat 1; dibawa ke Vila Dharmaputra di Puncak-Bogor; Johan menunjukkan foto terbaru Gema di halaman yayasan rumah aman (yang lokasinya bocor lewat oknum staf yang disuap kaki tangan Johan) untuk mematahkan pertahanan mental Nira dan Raga; keduanya dibiarkan hidup karena kartu kunci NFC perangkat kripto belum diserahkan.
 
 Perubahan Situasi / Hubungan: Posisi Nira dan Raga sangat tertekan karena seluruh perjuangan mereka menjaga Gema sejak awal kini dibalik menjadi titik lemah mereka.
 
@@ -820,7 +822,7 @@ Tujuan Bab: Mengungkap peta kepentingan Pak Johan, mempertegas analisis Nira, se
 
 Tokoh Fokus: Pak Johan dan Nira (bersama Raga dan Bima).
 
-Konflik / Masalah: Pak Johan memaksa Nira dan Raga merebut 150 kg berlian konflik dan obligasi pembawa dari gudang pelabuhan swasta berpenjagaan ketat sebagai syarat kartu kunci NFC dan keselamatan Gema.
+Konflik / Masalah: Pak Johan memaksa Nira dan Raga merebut 150 kg berlian konflik dan obligasi pembawa dari gudang pelabuhan swasta berpenjagaan ketat sebagai syarat penukaran kartu kunci NFC perangkat kripto dan keselamatan Gema.
 
 Motivasi Tindakan: Johan ingin memenuhi tuntutan rekanan internasionalnya dan mencairkan dana kripto; Nira dan Raga dipaksa menuruti demi nyawa Gema.
 
@@ -878,19 +880,19 @@ Hubungan Antarbab: Melanjutkan penerbangan dari Bab 35 dan langsung berlanjut ke
 
 Bab 37 — Berlian di Balik Peti Kemas
 
-Tujuan Bab: Menyelesaikan perebutan tiga peti berlian dan obligasi, memperlihatkan ketajaman penyaringan data Nira, serta mencatat kerugian nyata di pihak pengawal Johan sebelum jatuh ke jebakan berikutnya.
+Tujuan Bab: Menyelesaikan perebutan tiga peti berlian dan obligasi, memperlihatkan ketajaman penyaringan data Nira secara logis, serta mencatat kerugian nyata di pihak pengawal Johan sebelum jatuh ke jebakan berikutnya.
 
 Tokoh Fokus: Nira (bersama Surya, Roko, Aldo, Lisa, dan Bima).
 
 Konflik / Masalah: Menyaring ribuan peti kemas di dermaga di bawah batas waktu pengalihan perhatian dan menghadapi perlawanan bersenjata saat memuat barang.
 
-Motivasi Tindakan: Menemukan dan mengamankan tiga peti berisi 150 kg berlian konflik dan obligasi pembawa sesuai tuntutan Johan demi keselamatan Gema.
+Motivasi Tindakan: Menemukan dan mengamankan peti berisi 150 kg berlian konflik dan obligasi pembawa sesuai tuntutan Johan demi keselamatan Gema.
 
-Peristiwa Penting: Nira menyaring ribuan kontainer lewat manifest pelabuhan menjadi empat peti kemas di Blok D; Roko mengendus aroma tinta obligasi di dermaga kering; tiga peti kedap air (~165 kg total) dimuat ke helikopter; Aldo dan Lisa tewas terkena ledakan roket saat melindungi muatan di dermaga; Bima membawa muatan ke titik serah terima pesisir Johan untuk dipindahkan ke off-site vault konsorsium.
+Peristiwa Penting: Berdasarkan analisis manifest pelabuhan, Nira menyaring ribuan kontainer menjadi empat kontainer kandidat milik perusahaan cangkang sindikat di Blok D; setelah pintu segel dibuka di dermaga kering dan Roko memeriksa keempatnya, satu kontainer terbukti hanya berisi muatan logam industri pengalih perhatian sementara aroma tinta sekuritas obligasi dan tiga peti kedap air (~165 kg total) ditemukan di dalam tiga kontainer lainnya; ketiga peti target dimuat ke helikopter; Aldo dan Lisa tewas terkena ledakan roket saat melindungi muatan di dermaga; Bima membawa muatan ke titik serah terima pesisir Johan untuk dipindahkan ke off-site vault konsorsium.
 
 Perubahan Situasi / Hubungan: Target tercapai dengan tewasnya dua eksekutor lapangan Johan, meninggalkan Bima sendirian mengawal Nira dan Raga menuju penyelesaian janji palsu Johan.
 
-Informasi Baru untuk Pembaca: Tiga peti tersebut diserahkan ke kurir Johan menuju off-site vault perusahaan cangkang konsorsium.
+Informasi Baru untuk Pembaca: Dari empat kontainer kandidat di Blok D, pemeriksaan lapangan memastikan hanya tiga kontainer yang memuat tiga peti target, dan ketiganya langsung diserahkan ke kurir Johan menuju off-site vault perusahaan cangkang konsorsium.
 
 Ketegangan / Pertanyaan Pembaca: Apakah Pak Johan akan menepati janjinya setelah barang yang diinginkan berada di tangannya?
 
@@ -898,19 +900,19 @@ Hubungan Antarbab: Melanjutkan operasi ganda dari Bab 36 dan mengarah pada jebak
 
 Bab 38 — Pengampunan Palsu
 
-Tujuan Bab: Menggeser ritme dari aksi lapangan ke ketegangan psikologis dan pengkhianatan politik: memperlihatkan rekayasa Johan–Benny–Reyhan, penangkapan yang memisahkan Nira dan Raga, serta pembalikan opini publik.
+Tujuan Bab: Menggeser ritme dari aksi lapangan ke ketegangan psikologis dan pengkhianatan politik: memperlihatkan rekayasa Johan–Benny–Reyhan, penyerahan final kartu kunci NFC perangkat kripto kepada kubu Johan, penangkapan yang memisahkan Nira dan Raga, serta pembalikan opini publik.
 
 Tokoh Fokus: Raga, Pak Johan, dan Menteri Haryo (bersama Nira, Bima, Benny, Reyhan, dan tim kejaksaan).
 
 Konflik / Masalah: Nira dan Raga dipaksa menandatangani surat pengakuan rekayasa dan merekam video terarah di bawah tekanan ancaman terhadap Gema, lalu dijebak dalam penangkapan yang memisahkan mereka.
 
-Motivasi Tindakan: Johan ingin melempar seluruh kesalahan ke Nira-Raga dan mengamankan kartu kunci NFC; Benny bermain dua muka; Reyhan bertindak sepihak demi menyelamatkan posisinya; kejaksaan melakukan penindakan atas transaksi yang terendus.
+Motivasi Tindakan: Johan ingin melempar seluruh kesalahan ke Nira-Raga dan mengamankan kartu kunci NFC perangkat kripto; Benny bermain dua muka; Reyhan bertindak sepihak demi menyelamatkan posisinya; kejaksaan melakukan penindakan atas transaksi yang terendus.
 
-Peristiwa Penting: Surya dilepas dengan transfer dan ancaman; kontak Johan dengan Menteri Haryo; pengambilan kartu kunci NFC di loker penitipan; penandatanganan surat dan rekaman video di kantor Benny; penyerahan kartu kunci NFC dan surat kepada utusan Johan sebelum utusan dan Bima kabur lewat lift belakang saat penindakan kejaksaan masuk; Nira ditangkap dan ditahan oleh kejaksaan, sementara Raga dibawa unit Reyhan ke Polsek Pinggiran Utara; potongan video suntingan dirilis ke publik.
+Peristiwa Penting: Surya dilepas dengan transfer dan ancaman; kontak Johan dengan Menteri Haryo; pengambilan kartu kunci NFC fisik perangkat kripto dari loker penitipan stasiun pinggiran (sementara prasasti perunggu, berkas Reyhan, dan ponsel bukti tetap di Loker Logistik safehouse, dan kartu akses serta kode Brankas Utama safehouse tetap disimpan terpisah oleh Raga); penandatanganan surat dan rekaman video di kantor Benny; penyerahan kartu kunci NFC perangkat kripto dan surat pengakuan kepada utusan Johan sebelum utusan dan Bima kabur membawa kartu NFC tersebut lewat lift belakang saat penindakan kejaksaan masuk; Nira ditangkap dan ditahan oleh kejaksaan, sementara Raga dibawa unit Reyhan ke Polsek Pinggiran Utara; potongan video suntingan dirilis ke publik.
 
-Perubahan Situasi / Hubungan: Nira dan Raga terpisah dalam penahanan dengan citra publik yang berbalik memusuhi mereka—menandai titik terendah mereka sejak awal cerita.
+Perubahan Situasi / Hubungan: Nira dan Raga terpisah dalam penahanan dengan citra publik yang berbalik memusuhi mereka—menandai titik terendah mereka sejak awal cerita—sementara kartu kunci NFC perangkat kripto sudah sepenuhnya berada di tangan kubu Johan.
 
-Informasi Baru untuk Pembaca: Raga berada di bawah kendali unit Reyhan di Polsek Pinggiran Utara, dan video suntingan telah disebarluaskan.
+Informasi Baru untuk Pembaca: Raga berada di bawah kendali unit Reyhan di Polsek Pinggiran Utara, kartu kunci NFC perangkat kripto sudah berpindah ke utusan Johan, dan video suntingan telah disebarluaskan.
 
 Ketegangan / Pertanyaan Pembaca: Bagaimana Nira bisa menolong Gema dan Raga ketika dirinya sendiri baru saja ditahan?
 
@@ -966,11 +968,11 @@ Konflik / Masalah: Mobil pengawal disergap di tol lingkar utara, Nira terlepas d
 
 Motivasi Tindakan: Meloloskan diri dari tembakan langsung di tol, mengambil perlengkapan yang dibutuhkan, menyelamatkan Raga dan Dani, lalu menyerahkan bukti kejahatan Reyhan sebelum Johan menghapus seluruh jejak digital.
 
-Peristiwa Penting: Penyergapan di tol lingkar utara (Yuda dan Aris terluka namun selamat setelah dievakuasi); Nira menuruni tanggul tol ke kawasan pergudangan (10 menit), mematahkan rantai borgol, mengambil mobil boks, menuju safehouse Jakarta Utara (5 menit) untuk mengambil perlengkapan dari Loker Logistik Tim (Brankas Utama tetap tersegel), lalu menuju polsek (15 menit); Nira dan Raga menyelamatkan Dani dan menyudutkan Reyhan yang menawarkan suap; berkas pemerasan brankas Benny diserahkan ke Dani untuk memborgol Reyhan dan diteruskan ke penyidik kejaksaan; pelanggaran syarat penangguhan serta penguasaan senjata tetap dicatat untuk diproses, sementara Nira dan Raga memilih menuntaskan ancaman Johan di bungker atas kesadaran sendiri.
+Peristiwa Penting: Penyergapan di tol lingkar utara (Yuda dan Aris terluka namun selamat setelah dievakuasi); Nira menuruni tanggul tol ke kawasan pergudangan (10 menit), mematahkan rantai borgol, mengambil mobil boks, menuju safehouse Jakarta Utara (5 menit) untuk mengambil perlengkapan serta barang bukti (prasasti perunggu, berkas Reyhan, dan ponsel bukti) dari Loker Logistik Tim (membiarkan Brankas Utama tetap tersegel), lalu menuju polsek (15 menit); Nira dan Raga menyelamatkan Dani dan menyudutkan Reyhan yang menawarkan suap; berkas pemerasan brankas Benny diserahkan ke Dani untuk memborgol Reyhan dan diteruskan ke penyidik kejaksaan; pelanggaran syarat penangguhan serta penguasaan senjata tetap dicatat untuk diproses, sementara Nira dan Raga (yang tetap membawa prasasti perunggu serta kartu akses dan kode Brankas Utama safehouse) memilih menuntaskan ancaman Johan di bungker atas kesadaran sendiri.
 
 Perubahan Situasi / Hubungan: Reyhan tumbang dan bukti kejahatannya diamankan, namun Nira dan Raga menyadari mereka telah melanggar syarat pengawasan dan memilih menyelesaikan urusan dengan Johan sebelum menyerahkan diri.
 
-Informasi Baru untuk Pembaca: Berkas Reyhan berhasil dipakai untuk menjeratnya, dan Nira-Raga menuju bungker Puncak-Bogor atas inisiatif mereka sendiri.
+Informasi Baru untuk Pembaca: Berkas Reyhan berhasil dipakai untuk menjeratnya, Brankas Utama safehouse tetap utuh tersegel, dan Nira-Raga menuju bungker Puncak-Bogor atas inisiatif mereka sendiri.
 
 Ketegangan / Pertanyaan Pembaca: Apa yang menanti mereka di dalam bungker tebing saat badai melanda pegunungan?
 
@@ -1006,11 +1008,11 @@ Konflik / Masalah: Menembus penjagaan di ruang server dan menyalin data terenkri
 
 Motivasi Tindakan: Mengamankan bukti kejahatan korupsi, pencucian uang, rekayasa pengakuan, dan lokasi penyimpanan berlian/obligasi agar bisa diserahkan ke aparat.
 
-Peristiwa Penting: Johan menyambar koper uang dan berlari menaiki poros tangga darurat menuju helipad; Raga melumpuhkan sisa pengawal dan memakai Kode Numerik dari prasasti perunggu untuk membuka dan menyalin data ke drive terenkripsi (bukti aliran dana, peta dompet/perusahaan cangkang, rekaman/metadata paksaan di kantor Benny, serta koordinat off-site vault berisi 150 kg berlian dan obligasi).
+Peristiwa Penting: Johan menyambar koper uang serta tas berisi kartu kunci NFC perangkat kripto (yang telah diterima dari utusannya di Bab 38) dan berlari menaiki poros tangga darurat menuju helipad; Raga melumpuhkan sisa pengawal dan memakai Kode Numerik dari prasasti perunggu untuk membuka dan menyalin data ke drive terenkripsi (bukti aliran dana, peta dompet/perusahaan cangkang, rekaman/metadata paksaan di kantor Benny, serta koordinat off-site vault berisi 150 kg berlian dan obligasi).
 
-Perubahan Situasi / Hubungan: Seluruh kunci bukti berada di tangan Raga, sementara Johan berusaha kabur lewat udara di tengah badai.
+Perubahan Situasi / Hubungan: Seluruh kunci bukti digital berada di tangan Raga, sementara Johan berusaha kabur lewat udara di tengah badai.
 
-Informasi Baru untuk Pembaca: Koordinat off-site vault dan rekaman/metadata asli paksaan pengakuan berhasil disalin.
+Informasi Baru untuk Pembaca: Koordinat off-site vault dan rekaman/metadata asli paksaan pengakuan berhasil disalin ke dalam drive terenkripsi.
 
 Ketegangan / Pertanyaan Pembaca: Akankah Johan berhasil lepas landas dari helipad tebing yang diterjang badai?
 
@@ -1018,19 +1020,19 @@ Hubungan Antarbab: Berjalan bersamaan dengan pelarian Johan ke atas dan langsung
 
 Bab 44 — Langit di Atas Tebing
 
-Tujuan Bab: Menyajikan puncak konflik karakter antara Nira dan Pak Johan di helipad puncak tebing yang penuh risiko nyata, di mana keputusan moral dan keberanian Nira—bukan kebetulan—menghentikan pelarian Johan.
+Tujuan Bab: Menyajikan puncak konflik karakter antara Nira dan Pak Johan di helipad puncak tebing yang logis dan berisiko tinggi, di mana keputusan Nira mencegat pelarian Johan serta keputusan gegabah pilot menerbangkan helikopter di tengah badai ekstrem menggagalkan pelarian Johan.
 
 Tokoh Fokus: Nira dan Pak Johan (bergabung kembali dengan Raga di akhir).
 
-Konflik / Masalah: Di tengah hujan badai dan angin tebing yang ganas, Pak Johan mengancam akan mengaktifkan perintah pembersihan darurat dan memburu Gema kembali jika Nira tidak mundur membiarkannya naik ke helikopter yang sudah menyala.
+Konflik / Masalah: Di tengah hujan badai dan angin gunung yang ganas, Pak Johan berupaya mencapai helikopter bermesin ganda yang sudah menyala sembari mengancam akan tetap memburu Gema jika Nira menghalanginya.
 
-Motivasi Tindakan: Johan ingin kabur membawa koper uang serta kartu NFC untuk mempertahankan kekuasaannya; Nira bertekad memutus rantai ancaman Johan terhadap keluarganya tanpa mengorbankan nyawanya sendiri, karena Gema membutuhkan ibunya pulang hidup-hidup.
+Motivasi Tindakan: Johan ingin kabur membawa koper uang serta tas kartu NFC perangkat kripto untuk menyelamatkan diri dan asetnya; Nira bertekad menghentikan pelarian Johan tanpa mempertaruhkan nyawanya secara sia-sia karena Gema membutuhkan ibunya pulang hidup-hidup.
 
-Peristiwa Penting: Konfrontasi jarak dekat di pelataran helipad yang licin diterpa angin badai: Johan menembak ke arah Nira sambil berlari menuju pintu helikopter yang rotornya berputar kencang dan goyah diterpa angin samping; Nira memanfaatkan jeda saat Johan menoleh mengejar koper uangnya untuk menembak kaki Johan hingga Johan terjatuh di ambang pintu kabin, lalu Nira melompat menahan pintu dan menarik Johan serta tas kartu NFC keluar dari helikopter yang sudah mulai terangkat miring; pilot yang panik oleh tarikan mendadak dan hantaman angin samping kehilangan keseimbangan hingga skid helikopter menyangkut pagar baja perimeter helipad dan terguling terbakar di tepi tebing, sementara Nira nyaris terseret jatuh sebelum Raga muncul dari pintu tangga darurat dan menariknya menjauh dari kobaran api; Johan yang terluka parah dan lumpuh tertinggal di pelataran untuk ditangani aparat, sedangkan Nira dan Raga turun lewat Sub-level 1 dan keluar melalui terowongan servis lereng bawah.
+Peristiwa Penting: Konfrontasi sengit di pelataran helipad yang licin diterpa angin badai: Nira menghadang jalur menuju helikopter dan baku tembak jarak dekat pecah; tembakan Nira mengenai paha/kaki Johan hingga Johan roboh kesakitan di dekat ambang pintu kabin dan tidak mampu berdiri atau melarikan diri; dalam kondisi terdesak oleh suara tembakan dan hembusan angin samping yang semakin ganas, pilot mengabaikan peringatan badai dan memaksakan lepas landas sebelum pintu dan keseimbangan muatan aman; hantaman angin tebing yang ekstrem membuat helikopter kehilangan kendali arah saat baru terangkat beberapa meter hingga baling-balingnya menghantam tiang pemancar baja perimeter helipad dan jatuh terbakar di tepi pelataran (turut menghanguskan tas kartu kunci NFC di dalam kabin); ledakan kecil dan gelombang panas mendorong Nira terpeleset ke arah bibir beton pelataran yang licin sebelum Raga muncul dari pintu tangga darurat dan menariknya mundur menjauh dari kobaran api; Johan yang terluka parah di kaki dan tidak mampu bergerak tertinggal di pelataran helipad untuk diamankan aparat yang menyusul naik ke kompleks vila, sementara Nira dan Raga turun lewat Sub-level 1 dan keluar melalui terowongan servis lereng bawah.
 
-Perubahan Situasi / Hubungan: Ancaman utama Johan dipatahkan melalui pilihan dan keberanian Nira sendiri, sementara Raga dan Nira selamat keluar dari tebing sebagai pasangan yang benar-benar saling menyelamatkan.
+Perubahan Situasi / Hubungan: Pelarian Johan terhenti akibat keberanian Nira mencegatnya dan keputusan gegabah pilot di tengah badai; Johan tidak mengalami cacat permanen yang tidak perlu, melainkan dilumpuhkan oleh luka tembak kaki hingga diamankan aparat untuk proses hukum, sementara Raga dan Nira selamat keluar dari tebing sebagai pasangan yang saling menjaga.
 
-Informasi Baru untuk Pembaca: Johan gagal kabur dan tertinggal dalam kondisi terluka di kompleks vila, sementara Nira dan Raga keluar melalui terowongan servis lereng bawah membawa bukti lengkap.
+Informasi Baru untuk Pembaca: Johan gagal kabur dan tertinggal dalam kondisi terluka di pelataran untuk ditangani petugas medis/aparat, kartu NFC kripto ikut musnah di helikopter, sedangkan Nira dan Raga keluar membawa drive data server, prasasti perunggu, serta kartu akses dan kode Brankas Utama safehouse.
 
 Ketegangan / Pertanyaan Pembaca: Setelah seluruh pertempuran selesai, bagaimana Nira dan Raga menghadapi konsekuensi hukum atas semua tindakan mereka sendiri?
 
@@ -1038,7 +1040,7 @@ Hubungan Antarbab: Menutup puncak aksi dan konfrontasi karakter di bungker pada 
 
 Bab 45 — Batas Jembatan Tol
 
-Tujuan Bab: Menutup pelarian lapangan dengan penyerahan diri secara sadar—mengubah pola dari melarikan diri menjadi menerima konsekuensi—serta menyerahkan seluruh bukti kepada Jaksa Kinanti.
+Tujuan Bab: Menutup pelarian lapangan dengan penyerahan diri secara sadar—mengubah pola dari melarikan diri menjadi menerima konsekuensi—serta menyerahkan seluruh bukti dan akses penyitaan aset kepada Jaksa Kinanti.
 
 Tokoh Fokus: Raga dan Nira (bersama Jaksa Kinanti dan aparat di lokasi).
 
@@ -1046,11 +1048,11 @@ Konflik / Masalah: Kendaraan mereka diblokade di jembatan layang tol di bawah so
 
 Motivasi Tindakan: Menyerahkan diri tanpa melukai aparat yang bertugas dan menyerahkan seluruh bukti serta akses aset agar kejahatan utama terbongkar secara resmi dan jalan pulang menuju Gema terbuka secara sah.
 
-Peristiwa Penting: Blokade di Jembatan Layang Tol Lembah Hijau; Raga mematikan mesin dan mengangkat tangan bersama Nira; Kinanti tiba (mengonfirmasi Yuda dan Aris selamat), menerima dan mencatat barang bukti (drive bukti, prasasti perunggu, serta kartu akses dan kode Brankas Utama safehouse utara Jakarta); Nira dan Raga kembali berada dalam tahanan/pengawasan untuk mempertanggungjawabkan perbuatan mereka sendiri; tindakan resmi aparat terhadap jaringan korupsi berjalan berdasarkan bukti yang diamankan.
+Peristiwa Penting: Blokade di Jembatan Layang Tol Lembah Hijau; Raga mematikan mesin dan mengangkat tangan bersama Nira; Kinanti tiba (mengonfirmasi Yuda dan Aris selamat), menerima dan mencatat barang bukti (drive terenkripsi data server Johan yang memuat log transaksi, peta alamat dompet kripto, rekaman paksaan kantor Benny, serta koordinat off-site vault 150 kg berlian/obligasi; prasasti perunggu; serta kartu akses fisik dan kode Brankas Utama safehouse utara Jakarta milik Viktor yang masih dipegang Raga sejak Bab 25); Nira dan Raga kembali berada dalam tahanan/pengawasan untuk mempertanggungjawabkan perbuatan mereka sendiri; penindakan resmi aparat terhadap jaringan korupsi dan pemulihan aset (termasuk pelacakan dompet kripto lintas negara berdasarkan log server) berjalan berdasarkan bukti yang diamankan.
 
 Perubahan Situasi / Hubungan: Nira dan Raga melepaskan senjata dan kendali jalanan, memilih jalan pertanggungjawaban demi masa depan yang bersih bagi Gema.
 
-Informasi Baru untuk Pembaca: Akses Brankas Utama safehouse dan seluruh data bukti sudah berada dalam pengamanan resmi aparat.
+Informasi Baru untuk Pembaca: Kartu akses fisik dan kode Brankas Utama safehouse (bukan kartu NFC perangkat kripto yang sudah diserahkan di Bab 38) beserta seluruh data server resmi berada dalam pengamanan aparat.
 
 Ketegangan / Pertanyaan Pembaca: Seperti apa wajah kehidupan mereka setelah melewati masa pertanggungjawaban dan akhirnya dipertemukan kembali dengan Gema?
 
@@ -1066,7 +1068,7 @@ Konflik / Masalah: Menghadapi jarak waktu dan rasa bersalah setelah melewati pro
 
 Motivasi Tindakan: Menebus masa lalu secara bertanggung jawab, menepati janji kepada Bu Rini dan Gema, serta membangun rumah yang tidak lagi dibangun di atas pelarian.
 
-Peristiwa Penting: Melalui latar peralihan waktu yang ringkas, digambarkan bahwa seluruh proses persidangan, pengembalian/penyitaan aset negara dan korban, serta kewajiban masa pidana/pembinaan atas perbuatan Nira dan Raga telah ditempuh hingga tuntas dan berkekuatan hukum tetap (dengan keringanan berkat peran kesaksian mereka yang meruntuhkan jaringan Johan–Haryo–Benny–Reyhan); momen inti bab berpusat di ruang tunggu terlindung saat Gema berlari memeluk Nira dan Raga setelah berbulan-bulan terpisah, diiringi tatapan haru Bu Rini yang menyerahkan kembali cincin warisan keluarga ke tangan kecil Gema di hadapan orang tuanya sebagai tanda janji yang akhirnya ditepati; percakapan tenang antara Nira dan Raga yang menunjukkan bagaimana hubungan mereka telah berubah dari sekadar pasangan bertahan hidup yang impulsif menjadi dua orang tua yang saling percaya dan berdamai dengan luka masing-masing; keberangkatan keluarga Nira, Raga, dan Gema dengan dokumen sah di dek kapal menuju Singapura terasa seperti napas lega pertama menuju rumah yang nyata, sementara kabar buronnya Tania dan Andrea serta misteri di balik pengkhianatan mereka terhadap Om Viktor menyisakan riak kecil untuk sekuel.
+Peristiwa Penting: Melalui latar peralihan waktu yang ringkas, digambarkan bahwa seluruh proses persidangan (termasuk perkara korupsi Johan, Haryo, Benny, dan Reyhan serta perkara pidana Nira dan Raga sendiri), pengembalian/penyitaan aset negara dan korban (termasuk pembukaan Brankas Utama safehouse memakai kartu akses dari Bab 45, penyitaan off-site vault berlian/obligasi, dan pembekuan aset kripto lewat jalur kerja sama lintas negara), serta kewajiban masa pidana/pembinaan atas perbuatan Nira dan Raga telah ditempuh hingga tuntas dan berkekuatan hukum tetap (dengan keringanan berkat peran kesaksian mereka); momen inti bab berpusat di ruang tunggu terlindung saat Gema berlari memeluk Nira dan Raga setelah berbulan-bulan terpisah, diiringi tatapan haru Bu Rini yang menyerahkan kembali cincin warisan keluarga ke tangan kecil Gema di hadapan orang tuanya sebagai tanda janji yang akhirnya ditepati; percakapan tenang antara Nira dan Raga yang menunjukkan bagaimana hubungan mereka telah berubah dari sekadar pasangan bertahan hidup yang impulsif menjadi dua orang tua yang saling percaya dan berdamai dengan luka masing-masing; keberangkatan keluarga Nira, Raga, dan Gema dengan dokumen sah di dek kapal menuju Singapura terasa seperti napas lega pertama menuju rumah yang nyata, sementara kabar buronnya Tania dan Andrea serta misteri di balik pengkhianatan mereka terhadap Om Viktor menyisakan riak kecil untuk sekuel.
 
 Perubahan Situasi / Hubungan: Nira, Raga, dan Gema akhirnya bersatu utuh sebagai keluarga dengan kebahagiaan yang terasa mahal, pantas, dan berakar pada tanggung jawab yang telah mereka bayar.
 
@@ -1088,7 +1090,7 @@ Jaksa Kinanti Larasati dan Bripka Dani (Bab 25, 38–41, 45–46): Menjadi poros
 
 9. Petunjuk, Misteri, Setup, dan Payoff
 
-Koper Perak, Perangkat Cold Wallet, Kartu Kunci NFC, & Seed Phrase: Diambil dari Loker 14 (Bab 1, 3–4), dibongkar di losmen (Bab 8), dianalisis Zack (Bab 16), dititipkan ke Viktor lalu disimpan di kapal pesiar marina (Bab 21, 25), diambil Andrea saat isolasi 72 jam lalu dijual ke Johan (Bab 31, 34), kartu NFC diserahkan di kantor Benny (Bab 38), dan data jejak dompet disalin dari server bungker (Bab 43).
+Koper Perak, Perangkat Cold Wallet, Kartu Kunci NFC, & Seed Phrase: Diambil dari Loker 14 (Bab 1, 3–4), dibongkar di losmen (Bab 8), dianalisis Zack (Bab 16), dititipkan ke Viktor lalu disimpan di kapal pesiar marina (Bab 21, 25), diambil Andrea saat isolasi 72 jam lalu dijual ke Johan (Bab 31, 34), kartu kunci NFC perangkat kripto diserahkan kepada utusan Johan di kantor Benny (Bab 38) dan ikut musnah saat helikopter Johan jatuh di tebing (Bab 44), sedangkan data jejak dompet disalin Raga dari server bungker (Bab 43) dan diserahkan dalam drive bukti ke Jaksa Kinanti (Bab 45).
 
 Prasasti Perunggu (Koordinat 1, Koordinat 2, & Kode Numerik): Ditemukan di koper (Bab 8), diperebutkan dan difoto (Bab 18–19), diuraikan Zack sebelum gugur (Bab 29), dipakai menuju galangan kapal (Bab 33), dipakai menyusup ke bungker tebing (Bab 42), dipakai membuka data server (Bab 43), dan diserahkan saat penutupan pelarian (Bab 45).
 
@@ -1096,9 +1098,9 @@ Gelang Pengawas, Ponsel Bukti, & Berkas Reyhan: Pemancar pengecoh disiapkan (Bab
 
 Jejak Emosional Gema & Cincin Warisan Keluarga: Foto Gema diselamatkan (Bab 5), Gema dipindahkan ke yayasan rumah aman (Bab 7), cincin disita sebagai jaminan sewa losmen (Bab 8), foto Gema menguatkan tekad di losmen (Bab 10), cincin ditebus (Bab 11), kabar Gema dan penitipan cincin/gambar lewat Bu Rini (Bab 20), perbincangan Nira-Raga tentang Gema sebelum badai konflik (Bab 25), ancaman foto Gema di Vila Dharmaputra (Bab 33), evakuasi aman Gema (Bab 39), dan reuni keluarga serta pengembalian cincin warisan kepada Gema di hadapan Nira dan Raga (Bab 46).
 
-Brankas Utama & Loker Logistik Safehouse Jakarta Utara: Dibagi sejak Bab 25; Loker Logistik dipakai menyimpan dan mengambil perlengkapan serta barang bukti (Bab 32, 41), sementara Brankas Utama tetap tertutup hingga aksesnya diserahkan (Bab 45).
+Brankas Utama (Kartu Akses & Kode) serta Loker Logistik Safehouse Jakarta Utara: Dibagi sejak Bab 25 dengan kartu akses dan kode Brankas Utama dipegang langsung oleh Raga dan Nira; Loker Logistik dipakai menyimpan dan mengambil perlengkapan serta barang bukti (Bab 32, 41), sementara Brankas Utama tetap tersegel hingga kartu akses dan kodenya diserahkan Raga kepada Jaksa Kinanti (Bab 45).
 
-150 Kg Berlian Konflik & Obligasi Pembawa: Menjadi syarat pemaksaan Johan (Bab 34), dicari lewat penyaringan manifest dan penciuman Roko lalu dibawa ke off-site vault konsorsium (Bab 37), dan lokasi off-site vault-nya ditemukan di server bungker (Bab 43).
+150 Kg Berlian Konflik & Obligasi Pembawa: Menjadi syarat pemaksaan Johan (Bab 34), disaring Nira dari empat kontainer kandidat Blok D hingga Roko dan pemeriksaan langsung memastikan tiga kontainer berisi 3 peti target lalu dibawa ke off-site vault konsorsium (Bab 37), dan lokasi off-site vault-nya ditemukan di server bungker (Bab 43).
 
 Utas Terbuka untuk Sekuel: Motif penuh serta jaringan di balik pengkhianatan Tania dan Andrea di marina, penyiksaan Om Viktor, serta nasib lanjutan tokoh pendukung (seperti Michelle, Felipe, Denny, Koh Alex, Bobby, Dion, dan Gio) tetap menjadi bahan pengembangan lanjutan.
 
@@ -1112,9 +1114,9 @@ Konsistensi Cedera Bahu Raga (Bab 2–44): Perhatikan agar Raga tidak digambarka
 
 Batas Teknologi Pelacakan (Bab 4–6 & 29–30): Pemancar pengecoh hanya bekerja dalam batas waktu tertentu sebelum verifikasi fisik dan putus total jika tali gelang diputus; sedangkan pelacakan laut mengandalkan kombinasi pelacak pada jaket saat dalam jangkauan serta sinyal marabahaya pendaratan darurat.
 
-Akses & Kendaraan Saat Penyergapan (Bab 35 & 41): Pastikan akses penerbangan uji di Bab 35 berpijak pada posisi aktif Bima di PT Rajawali, dan pastikan alur Nira di Bab 41 (menuruni tanggul tol ke pergudangan, mengambil mobil boks, mampir ke Loker Logistik safehouse, lalu ke polsek) mengalir ringkas tanpa menghambat ketegangan adegan.
+Penyaringan Kontainer & Akses Kendaraan (Bab 35, 37, & 41): Pastikan di Bab 37 dijelaskan secara singkat bahwa empat kontainer Blok D adalah kandidat awal dari manifest sebelum satu kontainer pengalih perhatian disingkirkan dan tiga peti target diangkut dari tiga kontainer lainnya; pastikan akses penerbangan uji Bab 35 berpijak pada posisi aktif Bima di PT Rajawali; dan pastikan alur Nira di Bab 41 (tanggul tol ke pergudangan, mobil boks, Loker Logistik safehouse, lalu ke polsek) mengalir ringkas.
 
-Keseimbangan Ritme Arc 5 (Bab 35–45): Pastikan Bab 35 berfokus pada penyusupan sunyi/tekanan psikologis, Bab 38–39 memberi ruang napas pada ketegangan politik dan batin, Bab 40 berfokus pada pertahanan ruang sempit, dan Bab 44 berfokus pada konfrontasi karakter Nira dengan Johan sebelum penyerahan diri di Bab 45.
+Pemisahan Kartu NFC Perangkat Kripto vs Kartu Akses Brankas Utama (Bab 32, 38, 41, 44–45): Pastikan dalam penulisan naskah bahwa kartu kunci NFC fisik (untuk perangkat cold wallet Johan) sudah diserahkan sepenuhnya kepada utusan Johan di Bab 38 dan ikut musnah di helikopter Johan pada Bab 44, sedangkan yang masih dipegang Raga-Nira hingga diserahkan kepada Jaksa Kinanti di Bab 45 adalah kartu akses fisik dan kode Brankas Utama safehouse Jakarta Utara (untuk penyitaan harta Menara Finansial Nusantara).
 
 11. Arah Ending
 
@@ -1132,12 +1134,10 @@ Pelindungan saksi, dokumen perjalanan, izin masuk/tinggal serta izin kerja di lu
 
 Apabila rincian hukum atau administrasi tertentu belum dipastikan sepenuhnya, utamakan kelogisan cerita dan catat poinnya untuk diperiksa belakangan tanpa mengubah dokumen ini menjadi analisis hukum.
 
-Ringkasan Revisi Terarah (v18.4)
+Ringkasan Pemolesan Akhir (v18.4)
 
-Kehadiran Emosional Gema (Bab 10, 20, 25, 26, 33, 34, 39): Menanamkan momen emosional alami tentang Gema di sela perjalanan (membuka kartu memori foto Gema saat Raga pulih di Bab 10, mendengar kabar kondisi Gema dan menitipkan pesan/cincin lewat Bu Rini tanpa membocorkan lokasi di Bab 20, momen perbincangan Nira-Raga tentang Gema sebelum retakan di Bab 25, serta pengakuan ketakutan Nira di Bab 34) agar ancaman Johan di Bab 33–34 memiliki bobot batin yang kuat.
+Kesinambungan Kontainer Bab 37: Memperjelas bahwa empat kontainer di Blok D merupakan kandidat awal hasil penyaringan manifest Nira; pemeriksaan di lapangan dan penciuman Roko memastikan satu kontainer hanya berisi muatan logam pengalih perhatian, sementara tiga peti target (~165 kg) berada di tiga kontainer lainnya.
 
-Ritme Konflik Arc 5 (Bab 35–45): Membedakan warna ketegangan tiap bab—penyusupan sunyi dan intimidasi di Bab 35, hitung mundur sabotase elektrik di Bab 36, perburuan kontainer dengan korban di pihak lawan di Bab 37, pengkhianatan dan ketegangan psikologis/negosiasi di Bab 38–39, pertahanan klaustrofobik di Bab 40–41, penyusupan bungker saat badai di Bab 42–43, konfrontasi karakter di Bab 44, dan penyerahan diri sadar di Bab 45.
+Logika Adegan Helikopter & Kondisi Johan Bab 44: Mengganti aksi menarik Johan keluar dari pintu helikopter yang sedang terangkat dengan konfrontasi tembak-menembak di pelataran helipad; tembakan Nira mengenai paha/kaki Johan hingga Johan roboh dan tidak mampu bergerak mencapai kabin, sementara pilot yang panik memaksakan lepas landas di tengah angin badai ekstrem hingga helikopter menghantam tiang pemancar dan jatuh terbakar (menghanguskan tas kartu NFC), dan Raga menarik Nira menjauh dari tepi pelataran yang licin. Johan tertinggal dalam kondisi terluka pada kakinya untuk diamankan aparat tanpa penetapan cacat permanen.
 
-Klimaks Konfrontasi Bab 44: Mengubah penyelesaian helipad dari tembakan teknis ke hidrolik menjadi konfrontasi langsung Nira dan Pak Johan di tengah badai, di mana keputusan Nira melumpuhkan Johan dan menariknya beserta tas kartu NFC keluar dari pintu helikopter yang goyah memicu kecelakaan helikopter secara sebab-akibat sekaligus menguji keselamatan Nira hingga diselamatkan Raga.
-
-Penutup Emosional Bab 46: Menggeser fokus Bab 46 dari rangkuman administratif/hukum menjadi reuni penuh haru antara Nira, Raga, Gema, dan Bu Rini, pengembalian cincin warisan ke tangan Gema, kematangan hubungan Nira-Raga, serta keberangkatan ke Singapura sebagai awal kehidupan baru yang layak diperjuangkan.
+Pemisahan Kartu Kunci NFC Perangkat Kripto vs Kartu Akses Brankas Utama (Bab 38–45): Mempertegas bahwa kartu kunci NFC fisik perangkat cold wallet diserahkan sepenuhnya kepada utusan Johan di Bab 38 dan ikut musnah dalam kecelakaan helikopter Bab 44, sedangkan dokumen/akses yang tetap disimpan Nira dan Raga hingga diserahkan kepada Jaksa Kinanti di Bab 45 adalah drive terenkripsi data server bungker, prasasti perunggu, serta kartu akses fisik dan kode Brankas Utama safehouse Jakarta Utara.
